@@ -1,0 +1,8 @@
+Koto
+Copyright (c) the Kime authors.
+
+Tests/KotoTests/Fixtures contains the CommonMark specification's examples
+(commonmark-0.31.2-spec.json, from https://spec.commonmark.org/0.31.2/spec.json, by John MacFarlane)
+and the GitHub Flavored Markdown specification and extension tests (gfm-spec.txt, gfm-extensions.txt,
+from https://github.com/github/cmark-gfm, test/), copied unmodified. Both specifications are licensed
+under Creative Commons BY-SA 4.0. They are used as test input only; no parser code is included.
